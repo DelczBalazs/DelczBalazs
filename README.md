@@ -4,14 +4,7 @@ I’m Balázs, a full-stack developer who loves building clean, scalable product
 
 ### About me
 
-I focus on clean code, strong fundamentals, and workflows that scale.  
-On the frontend I’m most at home with **TypeScript, React, and Tailwind CSS**.  
-On the backend I work with **Java / Spring** and **Node.js / Express**, usually with **PostgreSQL** or **MongoDB**, running in **Docker**.
+On the frontend I enjoy working with **TypeScript/React/Tailwind**, and on the backend with **Java/Spring** or **Node.js/Express** plus **PostgreSQL/MongoDB**.  
+I care about **SOLID/DRY**, clear commit messages, and helpful READMEs, and I like building things that feel reliable and easy to work with. Outside of code I recharge with hiking, cycling, and making music.
 
-**My goal:** ship production-minded features with great DX, consistent UX, and performance you can trust.
-
----
-
-### Portfolio
-
-👉 Check out my portfolio: **[delczbalazs.github.io](https://delczbalazs.github.io)**
+🔗 Portfolio: **[delczbalazs.github.io](https://delczbalazs.github.io)**
